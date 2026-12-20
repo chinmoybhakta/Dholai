@@ -1,0 +1,32 @@
+{
+  "move": "decoy",
+  "accent": "#ff894c",
+  "fabric": "#ede2ce",
+  "jab": 10,
+  "recovery": 0.4,
+  "cooldown": 8,
+  "damage": 14,
+  "head": {
+    "x": 92,
+    "y": 142,
+    "width": 97,
+    "skin": "#ce7740",
+    "mask": "M0 0H180V134L136 129Q114 153 92 157Q65 153 51 132L0 125Z"
+  },
+  "body": {
+    "cut": "scarf",
+    "sleeve": "#f9f1dc",
+    "width": 1,
+    "height": 1.04,
+    "stance": 49
+  },
+  "strike": {
+    "duration": 0.44,
+    "beats": [
+      [
+        0.24,
+        "upper"
+      ]
+    ]
+  }
+}

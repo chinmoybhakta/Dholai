@@ -1,0 +1,171 @@
+[
+  {
+    "reference": "Sheikh Mujibur Rahman",
+    "group": "Awami League",
+    "folder": "Bongo Boltu",
+    "bangla": "বঙ্গ বল্টু",
+    "dialouge": {
+      "entry": "ভাইসব, পেছনের সারিতে শোনা যায়?",
+      "attack": "এই যে, ধরো!",
+      "victory": "কী বলছিলাম, মনে আছে তো?",
+      "defeat": "আরে, আমার কথা তো শেষ হয় নাই!",
+      "special_power": "মাইকটা একটু বাড়াও তো!"
+    }
+  },
+  {
+    "reference": "Sheikh Hasina",
+    "group": "Awami League",
+    "folder": "Hashu Apa",
+    "bangla": "হাসু আপা",
+    "dialouge": {
+      "entry": "কী ব্যাপার, আমাকে দেখে এত চুপ কেন?",
+      "attack": "এই নাও দেখি!",
+      "victory": "কী, আপার কথা এখন মনে পড়ছে?",
+      "defeat": "ও মা, এটা আবার কখন হলো?",
+      "special_power": "একটু সরে দাঁড়াও, গাড়ি আসছে!"
+    }
+  },
+  {
+    "reference": "Sajeeb Ahmed Wazed Joy",
+    "group": "Awami League",
+    "folder": "Joy Stick",
+    "bangla": "জয় স্টিক",
+    "dialouge": {
+      "entry": "ভাই, পিং কত? পরে আবার দোষ দিয়ো না।",
+      "attack": "খাইছো কম্বো?",
+      "victory": "কী ভাই, এখন নেট ঠিক আছে?",
+      "defeat": "আরে ধুর, বাটনই তো চাপি নাই!",
+      "special_power": "এক চাপে দুই ঘুষি!"
+    }
+  },
+  {
+    "reference": "Sheikh Rehana",
+    "group": "Awami League",
+    "folder": "Cha Rani",
+    "bangla": "চা রানি",
+    "dialouge": {
+      "entry": "চা বসাইছি, এর মধ্যেই শেষ করি চলেন।",
+      "attack": "হাত সরান!",
+      "victory": "দেখলেন, চা এখনও গরম!",
+      "defeat": "ইশ, চুলাটা বন্ধ করি নাই!",
+      "special_power": "সাবধানে ভাই, গায়ে পড়বে!"
+    }
+  },
+  {
+    "reference": "Ziaur Rahman",
+    "group": "BNP",
+    "folder": "Khal Kata baba",
+    "bangla": "খাল কাটা বাবা",
+    "dialouge": {
+      "entry": "কোদালটা ধরো তো, আগে মাপটা নিই।",
+      "attack": "মাটি ছাড়ো!",
+      "victory": "বলছিলাম না, এইখান দিয়ে পানি যাবে?",
+      "defeat": "আহা, নিজের খালেই পড়লাম!",
+      "special_power": "পা সামলে, পানি আসছে!"
+    }
+  },
+  {
+    "reference": "Khaleda Zia",
+    "group": "BNP",
+    "folder": "Putul Rani",
+    "bangla": "পুতুল রানি",
+    "dialouge": {
+      "entry": "পুতুল দেখে খেলনা ভাবছেন নাকি?",
+      "attack": "চালটা দেখেন!",
+      "victory": "এইবার বুঝছেন, সুতা কার হাতে?",
+      "defeat": "ইশ, সুতাটা পেঁচায় গেল!",
+      "special_power": "এক টানেই খেলা শেষ!"
+    }
+  },
+  {
+    "reference": "Tarique Rahman",
+    "group": "BNP",
+    "folder": "Card Baba",
+    "bangla": "কার্ড বাবা",
+    "dialouge": {
+      "entry": "কার্ড আনছেন তো? ছবি মিলায় দেখি।",
+      "attack": "এই নেন!",
+      "victory": "আপনার কার্ডটা রেখে যান।",
+      "defeat": "আরে, আমারটাই মেয়াদ শেষ?",
+      "special_power": "লাইন ধরেন, কার্ড দিচ্ছি!"
+    }
+  },
+  {
+    "reference": "Hussain Muhammad Ershad",
+    "group": "Jatiya Party",
+    "folder": "Chhora Sir",
+    "bangla": "ছড়া স্যার",
+    "dialouge": {
+      "entry": "দুই লাইন লিখেছি, শুনেই যান না।",
+      "attack": "মিলটা ধরেন!",
+      "victory": "করতে এলেন লড়াই, এখন বলেন বাড়ি যাই!",
+      "defeat": "আহা, শেষ লাইনটা কী যেন ছিল?",
+      "special_power": "এক দুই তিন, এবার ঘুরে দাঁড়ান মশাই!"
+    }
+  },
+  {
+    "reference": "Shafiqur Rahman",
+    "group": "Jamaat-e-Islami",
+    "folder": "Doctor Dhak Dhak",
+    "bangla": "ডাক্তার ধক ধক",
+    "dialouge": {
+      "entry": "বসেন, আগে একটু প্রেসারটা দেখি।",
+      "attack": "শ্বাস নিন!",
+      "victory": "বলেছিলাম, বিশ্রাম দরকার।",
+      "defeat": "আমারই দেখি মাথা ঘুরছে!",
+      "special_power": "বুকটা এত ধড়ফড় করে কেন?"
+    }
+  },
+  {
+    "reference": "Syed Abdullah Muhammad Taher",
+    "group": "Jamaat-e-Islami",
+    "folder": "Time Bhai",
+    "bangla": "টাইম ভাই",
+    "dialouge": {
+      "entry": "ঘড়ি মিলায় নেন, পরে কিন্তু সময় পাবেন না।",
+      "attack": "এইবার!",
+      "victory": "কী ভাই, আর পাঁচ মিনিট লাগবে?",
+      "defeat": "এক সেকেন্ড আগে মারলেই হতো!",
+      "special_power": "ঘণ্টা পড়লেই কিন্তু শেষ!"
+    }
+  },
+  {
+    "reference": "Nahid Islam",
+    "group": "NCP",
+    "folder": "Na Heat",
+    "bangla": "না হিট",
+    "dialouge": {
+      "entry": "ভাই, আগে ফ্যানটা আমার দিকে ঘোরান।",
+      "attack": "ঠান্ডা হন!",
+      "victory": "এই তো, এখন একটু বাতাস লাগছে।",
+      "defeat": "উফ, এই গরমে খেলা যায়?",
+      "special_power": "ফ্যানটা পাঁচে দে তো!"
+    }
+  },
+  {
+    "reference": "Sarjis Alam",
+    "group": "NCP",
+    "folder": "Charge Is Alam",
+    "bangla": "চার্জ ইজ আলম",
+    "dialouge": {
+      "entry": "কারও কাছে চার্জার আছে? দুই পারসেন্ট বাকি।",
+      "attack": "শক খাইছো?",
+      "victory": "এক চার্জেই দুই রাউন্ড চলবে!",
+      "defeat": "ধুর, তারটা ঢিলা ছিল!",
+      "special_power": "প্লাগটা লাগা, এখন দেখ!"
+    }
+  },
+  {
+    "reference": "Hasnat Abdullah",
+    "group": "NCP",
+    "folder": "Hasnat Bhai",
+    "bangla": "হাসনাত ভাই",
+    "dialouge": {
+      "entry": "ভাই, সিরিয়াস থাকেন। আমার কিন্তু হাসি পায়।",
+      "attack": "কই যান?",
+      "victory": "বলছিলাম না, হাসাইয়েন না!",
+      "defeat": "আরে ভাই, আমি তো মজা করছিলাম!",
+      "special_power": "ওইটা আমি না, এই যে আমি!"
+    }
+  }
+]

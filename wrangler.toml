@@ -1,0 +1,9 @@
+name = "dholai"
+main = "dist/server/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dholai-db"
+database_id = "c770a508-7d3f-40fb-ac12-4fbd1e13999a"

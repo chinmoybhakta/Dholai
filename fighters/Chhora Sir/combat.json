@@ -1,0 +1,40 @@
+{
+  "move": "rings",
+  "accent": "#ca93ff",
+  "fabric": "#343349",
+  "jab": 8,
+  "recovery": 0.32,
+  "cooldown": 8,
+  "damage": 14,
+  "head": {
+    "x": 89,
+    "y": 135,
+    "width": 105,
+    "skin": "#d98d56",
+    "mask": "M0 0H180V102L123 112Q116 136 98 145Q73 139 44 119L0 110Z"
+  },
+  "body": {
+    "cut": "stripe",
+    "sleeve": "#393b51",
+    "width": 1.03,
+    "height": 1.04,
+    "stance": 45
+  },
+  "strike": {
+    "duration": 0.77,
+    "beats": [
+      [
+        0.11,
+        "cross"
+      ],
+      [
+        0.26,
+        "straight"
+      ],
+      [
+        0.52,
+        "hook"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "move": "reflect",
+  "accent": "#53efd5",
+  "fabric": "#262434",
+  "jab": 7,
+  "recovery": 0.26,
+  "cooldown": 8,
+  "damage": 14,
+  "head": {
+    "x": 95,
+    "y": 136,
+    "width": 107,
+    "skin": "#e29454",
+    "mask": "M0 0H180V110L133 110Q118 140 96 148Q72 149 56 126L0 119Z"
+  },
+  "body": {
+    "cut": "kurta",
+    "sleeve": "#333344",
+    "width": 0.87,
+    "height": 1.08,
+    "stance": 52
+  },
+  "strike": {
+    "duration": 0.36,
+    "beats": [
+      [
+        0.18,
+        "palm"
+      ]
+    ]
+  }
+}

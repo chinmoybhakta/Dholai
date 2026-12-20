@@ -1,0 +1,32 @@
+{
+  "move": "canal",
+  "accent": "#cbeb69",
+  "fabric": "#626737",
+  "jab": 9,
+  "recovery": 0.38,
+  "cooldown": 8,
+  "damage": 14,
+  "head": {
+    "x": 92,
+    "y": 137,
+    "width": 95,
+    "skin": "#d78447",
+    "mask": "M0 0H180V109L141 115Q118 142 92 145Q71 143 59 122L0 117Z"
+  },
+  "body": {
+    "cut": "field",
+    "sleeve": "#767444",
+    "width": 1.08,
+    "height": 1.02,
+    "stance": 51
+  },
+  "strike": {
+    "duration": 0.47,
+    "beats": [
+      [
+        0.13,
+        "straight"
+      ]
+    ]
+  }
+}

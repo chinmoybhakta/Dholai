@@ -1,0 +1,32 @@
+{
+  "move": "dash",
+  "accent": "#55bdff",
+  "fabric": "#155198",
+  "jab": 8,
+  "recovery": 0.32,
+  "cooldown": 8,
+  "damage": 14,
+  "head": {
+    "x": 94,
+    "y": 145,
+    "width": 81,
+    "skin": "#dc9355",
+    "mask": "M0 0H180V123Q152 154 104 166Q67 177 24 146L0 120Z"
+  },
+  "body": {
+    "cut": "silver",
+    "sleeve": "#3a8de2",
+    "width": 0.97,
+    "height": 0.94,
+    "stance": 36
+  },
+  "strike": {
+    "duration": 0.37,
+    "beats": [
+      [
+        0.2,
+        "rise"
+      ]
+    ]
+  }
+}

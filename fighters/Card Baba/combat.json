@@ -1,0 +1,32 @@
+{
+  "move": "cards",
+  "accent": "#90cef9",
+  "fabric": "#303342",
+  "jab": 9,
+  "recovery": 0.38,
+  "cooldown": 8,
+  "damage": 14,
+  "head": {
+    "x": 94,
+    "y": 138,
+    "width": 99,
+    "skin": "#e69757",
+    "mask": "M0 0H180V110L139 115Q129 137 100 147Q74 148 54 125L0 118Z"
+  },
+  "body": {
+    "cut": "cards",
+    "sleeve": "#444858",
+    "width": 0.96,
+    "height": 1.07,
+    "stance": 46
+  },
+  "strike": {
+    "duration": 0.52,
+    "beats": [
+      [
+        0.33,
+        "low"
+      ]
+    ]
+  }
+}

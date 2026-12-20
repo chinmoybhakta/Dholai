@@ -1,0 +1,36 @@
+{
+  "move": "charge",
+  "accent": "#ffdf4a",
+  "fabric": "#292b43",
+  "jab": 10,
+  "recovery": 0.44,
+  "cooldown": 8,
+  "damage": 14,
+  "head": {
+    "x": 96,
+    "y": 132,
+    "width": 100,
+    "skin": "#f3a66a",
+    "mask": "M0 0H180V111L135 112Q124 136 101 139Q75 141 54 118L0 110Z"
+  },
+  "body": {
+    "cut": "band",
+    "sleeve": "#393b55",
+    "width": 0.94,
+    "height": 1.03,
+    "stance": 55
+  },
+  "strike": {
+    "duration": 0.7,
+    "beats": [
+      [
+        0.1,
+        "straight"
+      ],
+      [
+        0.21,
+        "cross"
+      ]
+    ]
+  }
+}

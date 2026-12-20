@@ -1,0 +1,1 @@
+Taps a spade against the ground and checks the slope.

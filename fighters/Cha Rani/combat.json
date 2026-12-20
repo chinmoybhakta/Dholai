@@ -1,0 +1,32 @@
+{
+  "move": "shield",
+  "accent": "#ff84a6",
+  "fabric": "#af345b",
+  "jab": 8,
+  "recovery": 0.32,
+  "cooldown": 8,
+  "damage": 14,
+  "head": {
+    "x": 91,
+    "y": 145,
+    "width": 82,
+    "skin": "#e69562",
+    "mask": "M0 0H180V115Q169 149 117 161Q91 176 59 163Q8 153 0 119Z"
+  },
+  "body": {
+    "cut": "floral",
+    "sleeve": "#ee8292",
+    "width": 1.04,
+    "height": 0.94,
+    "stance": 40
+  },
+  "strike": {
+    "duration": 0.34,
+    "beats": [
+      [
+        0.15,
+        "elbow"
+      ]
+    ]
+  }
+}

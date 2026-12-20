@@ -1,0 +1,40 @@
+{
+  "move": "echo",
+  "accent": "#74ffd7",
+  "fabric": "#182d54",
+  "jab": 6,
+  "recovery": 0.26,
+  "cooldown": 8,
+  "damage": 14,
+  "head": {
+    "x": 94,
+    "y": 135,
+    "width": 109,
+    "skin": "#d88a53",
+    "mask": "M0 0H180V109L131 113Q117 139 93 144Q73 143 56 122L0 110Z"
+  },
+  "body": {
+    "cut": "pixel",
+    "sleeve": "#1f3966",
+    "width": 0.93,
+    "height": 1.07,
+    "stance": 45
+  },
+  "strike": {
+    "duration": 0.76,
+    "beats": [
+      [
+        0.09,
+        "straight"
+      ],
+      [
+        0.23,
+        "cross"
+      ],
+      [
+        0.58,
+        "straight"
+      ]
+    ]
+  }
+}

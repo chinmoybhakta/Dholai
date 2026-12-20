@@ -1,0 +1,36 @@
+{
+  "move": "wave",
+  "accent": "#ffd16c",
+  "fabric": "#202333",
+  "jab": 10,
+  "recovery": 0.41,
+  "cooldown": 8,
+  "damage": 14,
+  "head": {
+    "x": 100,
+    "y": 138,
+    "width": 94,
+    "skin": "#e79656",
+    "mask": "M0 0H180V110L147 119Q124 149 100 147Q73 143 54 124L0 118Z"
+  },
+  "body": {
+    "cut": "mandarin",
+    "sleeve": "#fff5df",
+    "width": 1.1,
+    "height": 1.02,
+    "stance": 47
+  },
+  "strike": {
+    "duration": 0.68,
+    "beats": [
+      [
+        0.14,
+        "palm"
+      ],
+      [
+        0.49,
+        "chop"
+      ]
+    ]
+  }
+}
